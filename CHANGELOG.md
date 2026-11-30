@@ -29,6 +29,9 @@ the server's relay.py together with the mod.
   staying intact.
 - Fishing: when you stand holding the fishing rod, partners' games now play the
   standing fishing scenario on your stand-in instead of leaving it idle.
+- Guests now get a once-per-mission message (and a note in README-PLAYERS.txt)
+  explaining that objective waypoints inside a running mission stay on the
+  host's map only.
 
 ## 0.9.1-beta.2 (beta, 3 Dec 2026) - protocol 14
 - Same as beta.1, with more detail in the log when an NPC dies on a guest's
