@@ -13,6 +13,9 @@ the server's relay.py together with the mod.
   TASK_CARRIABLE attaches so the game's own carrying animation isn't
   interrupted, and attach pinned fallback bodies to the upper spine bone
   instead of root bone 0.
+- Heavy NPC hits in a partner's world now stagger or ragdoll your character on
+  your own screen (with a short cooldown to prevent stun-lock), and stand-in
+  ragdolls from NPC hits are relayed as well.
 
 ## 0.9.1-beta.2 (beta, 3 Dec 2026) - protocol 14
 - Same as beta.1, with more detail in the log when an NPC dies on a guest's
