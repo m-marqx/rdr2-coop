@@ -137,6 +137,8 @@ namespace RDR2Coop.Net
         // The host's pause menu pauses every game: "1" every second while open, "0" when closed (Takeo, 2 Dec 2026).
         Pause = 28,
         // Community build numbers (40 and up, clear of upstream's):
+        // Wilderness campfires placed by a player (#19, src/Net/Campfire.cs, src/Mod/Campfires.cs).
+        Campfire = 53,
         // A player put a pelt, carcass, or NPC onto a partner's stand-in horse (#15, src/Mod/HorseStow.cs).
         HorseStow = 54 }
 
