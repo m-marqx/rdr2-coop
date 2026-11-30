@@ -9,6 +9,10 @@ the server's relay.py together with the mod.
   appears first or the impact point is slightly offset.
 - Removing the saddle from your horse now shows on partners' screens (the horse's
   look is also checked while you stand beside it on foot, not only while riding).
+- Carrying a corpse on a partner's shoulder: pause steering briefly while
+  TASK_CARRIABLE attaches so the game's own carrying animation isn't
+  interrupted, and attach pinned fallback bodies to the upper spine bone
+  instead of root bone 0.
 
 ## 0.9.1-beta.2 (beta, 3 Dec 2026) - protocol 14
 - Same as beta.1, with more detail in the log when an NPC dies on a guest's
