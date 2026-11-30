@@ -16,6 +16,9 @@ the server's relay.py together with the mod.
 - Heavy NPC hits in a partner's world now stagger or ragdoll your character on
   your own screen (with a short cooldown to prevent stun-lock), and stand-in
   ragdolls from NPC hits are relayed as well.
+- Co-op menu (F10 twice): guard row labels, actions and drawing against
+  exceptions (closing cleanly instead of locking controls) and log row count,
+  errors and active filter each time the menu opens.
 
 ## 0.9.1-beta.2 (beta, 3 Dec 2026) - protocol 14
 - Same as beta.1, with more detail in the log when an NPC dies on a guest's
