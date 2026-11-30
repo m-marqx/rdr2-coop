@@ -3,6 +3,11 @@
 Servers and players must run the same protocol version; when it changes, update
 the server's relay.py together with the mod.
 
+## Unreleased - protocol 14
+- Fire bottles (regular and volatile), volatile dynamite and poison bottles
+  thrown by a partner are now relayed reliably even when a secondary flame tag
+  appears first or the impact point is slightly offset.
+
 ## 0.9.1-beta.2 (beta, 3 Dec 2026) - protocol 14
 - Same as beta.1, with more detail in the log when an NPC dies on a guest's
   screen but not the host's (seen mostly in random encounters: robberies,
