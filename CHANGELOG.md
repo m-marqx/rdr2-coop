@@ -19,6 +19,9 @@ the server's relay.py together with the mod.
 - Co-op menu (F10 twice): guard row labels, actions and drawing against
   exceptions (closing cleanly instead of locking controls) and log row count,
   errors and active filter each time the menu opens.
+- Partners blown over by an explosion now ragdoll on your screen (ragdolls are
+  no longer skipped when the blast throws them past 3 m or mid-move, and the
+  stand-in takes their launch velocity).
 
 ## 0.9.1-beta.2 (beta, 3 Dec 2026) - protocol 14
 - Same as beta.1, with more detail in the log when an NPC dies on a guest's
