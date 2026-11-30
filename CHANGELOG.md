@@ -7,6 +7,8 @@ the server's relay.py together with the mod.
 - Fire bottles (regular and volatile), volatile dynamite and poison bottles
   thrown by a partner are now relayed reliably even when a secondary flame tag
   appears first or the impact point is slightly offset.
+- Removing the saddle from your horse now shows on partners' screens (the horse's
+  look is also checked while you stand beside it on foot, not only while riding).
 
 ## 0.9.1-beta.2 (beta, 3 Dec 2026) - protocol 14
 - Same as beta.1, with more detail in the log when an NPC dies on a guest's
