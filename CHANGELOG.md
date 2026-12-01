@@ -90,6 +90,14 @@ the server's relay.py together with the mod.
   the cause, its health, distance from the owner's spot, height above ground and
   whether it was swimming, burning, falling or ragdolling.
 - Fixed the built-in server's join address: it no longer shows an empty or unusable address ("friends join :27460") when the router gives no usable internet address, a failed UPnP renewal no longer passes silently or wipes the known address, and a changed address is shown and said as soon as it is known.
+- Optional friendly fire ([Gameplay] FriendlyFire, off by default; also in the
+  F10 co-op menu): partners can shoot and hurt each other. It only applies
+  between two players who both have it on; the shooter's game decides the hit,
+  the target's game plays the real impact, and a headshot always hurts. A
+  partner who has it on shows as hostile on the map, and their shots near you
+  flash the threat arc. No protocol change: older versions ignore it.
+- Tests: relay.py tests fall back to `python` where `python3` is missing
+  (Windows).
 
 ## 0.9.1-beta.2 (beta, 3 Dec 2026) - protocol 14
 - Same as beta.1, with more detail in the log when an NPC dies on a guest's
