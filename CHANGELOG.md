@@ -34,6 +34,11 @@ the server's relay.py together with the mod.
   host's map only.
 - Clarified in RDR2Coop.ini and README-PLAYERS.txt that setting AppearAs= skips
   outfit copying (outfits only match your own character model).
+- A partner taking cover now takes cover on your screen too (#44): their stand-in
+  goes into cover where they are, facing the same way, and stands up when they
+  do, instead of standing upright beside the wall. The log says once whether the
+  stand-in made it into cover ("a stand-in's cover: ..."). Both players need
+  this version for it.
 
 ## 0.9.1-beta.2 (beta, 3 Dec 2026) - protocol 14
 - Same as beta.1, with more detail in the log when an NPC dies on a guest's
