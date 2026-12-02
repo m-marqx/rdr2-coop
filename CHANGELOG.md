@@ -89,6 +89,7 @@ the server's relay.py together with the mod.
   spot instead of getting up where it fell. The log line for such a death now says
   the cause, its health, distance from the owner's spot, height above ground and
   whether it was swimming, burning, falling or ragdolling.
+- Fixed the built-in server's join address: it no longer shows an empty or unusable address ("friends join :27460") when the router gives no usable internet address, a failed UPnP renewal no longer passes silently or wipes the known address, and a changed address is shown and said as soon as it is known.
 
 ## 0.9.1-beta.2 (beta, 3 Dec 2026) - protocol 14
 - Same as beta.1, with more detail in the log when an NPC dies on a guest's
