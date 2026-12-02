@@ -39,6 +39,12 @@ the server's relay.py together with the mod.
   do, instead of standing upright beside the wall. The log says once whether the
   stand-in made it into cover ("a stand-in's cover: ..."). Both players need
   this version for it.
+- Doors the host opens now open for partners too (#45: the motel room in
+  Valentine, a store's back room): a door that was unlocked but left shut on a
+  partner's screen swings open like the host's, and a door the host's game lets
+  go of (a mission or robbery done with it) is unlocked for partners instead of
+  staying locked, so nobody walks through a shut door. The log says
+  "doors: door ... swings open here too" or "... unlocked here too" for each one.
 
 ## 0.9.1-beta.2 (beta, 3 Dec 2026) - protocol 14
 - Same as beta.1, with more detail in the log when an NPC dies on a guest's
