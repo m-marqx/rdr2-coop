@@ -74,6 +74,14 @@ the server's relay.py together with the mod.
     taken once. Hidden people far behind you are let go (they piled up until
     copies couldn't spawn). NPC looks go to a newcomer who took a leaver's
     place. No saves folder: the host's story stays off, and the game says why.
+- Stranger missions and Mudtown 3 for guests (from Erekle2909's fork). Not
+  tested in game yet. The 40 story and honour missions the game runs as
+  stranger (rcm_*) scripts now count as story missions: guests come along,
+  and cutscenes and companions work in them. Mudtown 3's opening cutscene
+  (played by its intro script, before the mission itself starts) plays on
+  guests' screens in full: its playback list is looked for in the intro's
+  memory too, again during the scene's first 6 s, and a guest who made the
+  scene with another list makes it again with the host's.
 
 ## 0.9.1-beta.2 (beta, 3 Dec 2026) - protocol 14
 - Same as beta.1, with more detail in the log when an NPC dies on a guest's
