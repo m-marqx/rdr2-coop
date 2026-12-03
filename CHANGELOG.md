@@ -45,6 +45,12 @@ the server's relay.py together with the mod.
   go of (a mission or robbery done with it) is unlocked for partners instead of
   staying locked, so nobody walks through a shut door. The log says
   "doors: door ... swings open here too" or "... unlocked here too" for each one.
+- Riding into a busy town as a guest, the host's people appear over about a
+  second instead of all in one frame: 4 new copies a frame, nearest first, with
+  at most 12 models loading at once. With up to 192 copies (0.9.1-beta.1) a town
+  asked the guest's game for all of them at once. Guests' games froze or closed
+  with "Unknown error: FFFFF" entering Valentine and Rhodes (#43, #51); this may
+  be why, not confirmed. The log says every 10 s how many were put off.
 
 ## 0.9.1-beta.2 (beta, 3 Dec 2026) - protocol 14
 - Same as beta.1, with more detail in the log when an NPC dies on a guest's
