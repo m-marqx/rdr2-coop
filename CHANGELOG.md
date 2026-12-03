@@ -82,6 +82,13 @@ the server's relay.py together with the mod.
   guests' screens in full: its playback list is looked for in the intro's
   memory too, again during the scene's first 6 s, and a guest who made the
   scene with another list makes it again with the host's.
+- NPC copies that drop dead on a partner's screen while alive for the owner (#50):
+  a copy is never held below 5% health (an NPC under 1% for the owner came over
+  as 0%, and its copy sat on 1 health, so anything killed it), copies don't drown,
+  and a copy that dies on its own 3 times in 30 s is spawned again at the owner's
+  spot instead of getting up where it fell. The log line for such a death now says
+  the cause, its health, distance from the owner's spot, height above ground and
+  whether it was swimming, burning, falling or ragdolling.
 
 ## 0.9.1-beta.2 (beta, 3 Dec 2026) - protocol 14
 - Same as beta.1, with more detail in the log when an NPC dies on a guest's
